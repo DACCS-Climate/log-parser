@@ -1,6 +1,6 @@
 ARG EXTENSIONS="prometheus" # space delimited string
 
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 
 ARG EXTENSIONS
 
